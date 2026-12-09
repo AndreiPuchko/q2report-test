@@ -32,7 +32,9 @@
                                 "1,1": {
                                     "data": "{rep.d.header.invoice_no}",
                                     "colspan": 2,
-                                    "style": {"text-decoration":"italic"}
+                                    "style": {
+                                        "text-decoration": "italic"
+                                    }
                                 }
                             }
                         },
@@ -98,5 +100,6 @@
                 }
             ]
         }
-    ]
+    ],
+    "title": "Invoice — GitHub Test-.-.-.-.-.-."
 }

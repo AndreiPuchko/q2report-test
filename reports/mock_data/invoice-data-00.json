@@ -1,21 +1,20 @@
 {
-"header":
-    [
+    "header": [
         {
-        "invoice_no": "INV-2026-084"
+            "invoice_no": "INV-2026-084"
         }
     ],
-"items":
-    [
+    "items": [
         {
-        "name": "Cloud Node",
-        "price": 4500.0,
-        "qty": 2
+            "name": "Cloud Node",
+            "price": 4500.0,
+            "qty": 2
         },
         {
-        "name": "Dedicated IP",
-        "price": 1250.0,
-        "qty": 1
+            "name": "Dedicated IP",
+            "price": 1250.0,
+            "qty": 1
         }
-    ]
+    ],
+    "title": "-.-."
 }
