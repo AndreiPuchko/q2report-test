@@ -1,0 +1,35 @@
+{
+    "params": {
+        ":id": "1"
+    },
+    "header": [
+        {
+            "id": "1",
+            "date": "2022-06-12",
+            "cid": "3",
+            "comment": "Free delivery",
+            "name": "Customer 2",
+            "address": "33 Old Street Oldtown"
+        }
+    ],
+    "lines": [
+        {
+            "id": "0",
+            "parent_id": "1",
+            "price": "45",
+            "qt": "92.1003",
+            "product": "Product 1",
+            "pid": "2",
+            "comment": ""
+        },
+        {
+            "id": "1",
+            "parent_id": "1",
+            "price": "3",
+            "qt": "5",
+            "product": "Product 2",
+            "pid": "1",
+            "comment": ""
+        }
+    ]
+}
